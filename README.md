@@ -48,7 +48,7 @@ mern-blog-assignment/
 | `PUT` | `/api/posts/:id` | Update an existing blog post |
 | `DELETE` | `/api/posts/:id` | Delete a blog post |
 
-## Running on macOS (MacBook M1)
+## Running on macOS 
 
 > **macOS Tip:** macOS AirPlay Receiver uses port `5000` by default. This project uses port `5001` for the backend to avoid port conflicts.
 
@@ -109,7 +109,7 @@ npm test
 npm run build
 ```
 
-## Docker & Docker Compose (Apple Silicon / M1 Ready)
+## Docker & Docker Compose (Apple Silicon)
 
 All Dockerfiles and Compose services use official multi-arch images (`node:22-alpine`, `nginx:1.27-alpine`, `mongo:8.0`) supporting `linux/arm64` natively.
 
